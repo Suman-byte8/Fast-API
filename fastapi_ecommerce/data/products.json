@@ -1,0 +1,453 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 599,
+    "stock": 120,
+    "brand": "LogiTech",
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 2499,
+    "stock": 80,
+    "brand": "RedGear",
+    "rating": 4.7
+  },
+  {
+    "id": 3,
+    "name": "Gaming Headset",
+    "category": "Electronics",
+    "price": 1799,
+    "stock": 65,
+    "brand": "HyperX",
+    "rating": 4.6
+  },
+  {
+    "id": 4,
+    "name": "USB-C Charger",
+    "category": "Accessories",
+    "price": 899,
+    "stock": 150,
+    "brand": "Anker",
+    "rating": 4.4
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 2199,
+    "stock": 50,
+    "brand": "JBL",
+    "rating": 4.8
+  },
+  {
+    "id": 6,
+    "name": "Smart Watch",
+    "category": "Wearables",
+    "price": 3999,
+    "stock": 45,
+    "brand": "Noise",
+    "rating": 4.3
+  },
+  {
+    "id": 7,
+    "name": "Fitness Band",
+    "category": "Wearables",
+    "price": 1499,
+    "stock": 90,
+    "brand": "boAt",
+    "rating": 4.2
+  },
+  {
+    "id": 8,
+    "name": "Laptop Stand",
+    "category": "Accessories",
+    "price": 799,
+    "stock": 70,
+    "brand": "AmazonBasics",
+    "rating": 4.5
+  },
+  {
+    "id": 9,
+    "name": "External SSD 512GB",
+    "category": "Storage",
+    "price": 4999,
+    "stock": 40,
+    "brand": "Samsung",
+    "rating": 4.9
+  },
+  {
+    "id": 10,
+    "name": "Webcam HD",
+    "category": "Electronics",
+    "price": 1299,
+    "stock": 55,
+    "brand": "LogiTech",
+    "rating": 4.4
+  },
+  {
+    "id": 11,
+    "name": "Office Chair",
+    "category": "Furniture",
+    "price": 6999,
+    "stock": 20,
+    "brand": "GreenSoul",
+    "rating": 4.6
+  },
+  {
+    "id": 12,
+    "name": "Study Table",
+    "category": "Furniture",
+    "price": 5499,
+    "stock": 25,
+    "brand": "HomeTown",
+    "rating": 4.3
+  },
+  {
+    "id": 13,
+    "name": "Water Bottle",
+    "category": "Home",
+    "price": 299,
+    "stock": 200,
+    "brand": "Milton",
+    "rating": 4.1
+  },
+  {
+    "id": 14,
+    "name": "Coffee Mug",
+    "category": "Home",
+    "price": 249,
+    "stock": 180,
+    "brand": "Cello",
+    "rating": 4.2
+  },
+  {
+    "id": 15,
+    "name": "LED Desk Lamp",
+    "category": "Home",
+    "price": 899,
+    "stock": 60,
+    "brand": "Philips",
+    "rating": 4.5
+  },
+  {
+    "id": 16,
+    "name": "Backpack",
+    "category": "Fashion",
+    "price": 1299,
+    "stock": 100,
+    "brand": "Wildcraft",
+    "rating": 4.4
+  },
+  {
+    "id": 17,
+    "name": "Running Shoes",
+    "category": "Fashion",
+    "price": 2499,
+    "stock": 75,
+    "brand": "Puma",
+    "rating": 4.6
+  },
+  {
+    "id": 18,
+    "name": "Casual T-Shirt",
+    "category": "Fashion",
+    "price": 599,
+    "stock": 140,
+    "brand": "Levis",
+    "rating": 4.3
+  },
+  {
+    "id": 19,
+    "name": "Jeans",
+    "category": "Fashion",
+    "price": 1499,
+    "stock": 85,
+    "brand": "Levis",
+    "rating": 4.5
+  },
+  {
+    "id": 20,
+    "name": "Formal Shirt",
+    "category": "Fashion",
+    "price": 999,
+    "stock": 95,
+    "brand": "Allen Solly",
+    "rating": 4.4
+  },
+  {
+    "id": 21,
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "price": 1999,
+    "stock": 110,
+    "brand": "boAt",
+    "rating": 4.5
+  },
+  {
+    "id": 22,
+    "name": "Power Bank 10000mAh",
+    "category": "Accessories",
+    "price": 1199,
+    "stock": 130,
+    "brand": "Mi",
+    "rating": 4.4
+  },
+  {
+    "id": 23,
+    "name": "Monitor 24 Inch",
+    "category": "Electronics",
+    "price": 8999,
+    "stock": 35,
+    "brand": "LG",
+    "rating": 4.7
+  },
+  {
+    "id": 24,
+    "name": "Printer",
+    "category": "Electronics",
+    "price": 6499,
+    "stock": 22,
+    "brand": "HP",
+    "rating": 4.3
+  },
+  {
+    "id": 25,
+    "name": "Router",
+    "category": "Networking",
+    "price": 1899,
+    "stock": 55,
+    "brand": "TP-Link",
+    "rating": 4.6
+  },
+  {
+    "id": 26,
+    "name": "Microphone",
+    "category": "Electronics",
+    "price": 2499,
+    "stock": 30,
+    "brand": "Fifine",
+    "rating": 4.5
+  },
+  {
+    "id": 27,
+    "name": "Tripod Stand",
+    "category": "Accessories",
+    "price": 799,
+    "stock": 70,
+    "brand": "Digitek",
+    "rating": 4.2
+  },
+  {
+    "id": 28,
+    "name": "Action Camera",
+    "category": "Electronics",
+    "price": 7999,
+    "stock": 18,
+    "brand": "GoPro",
+    "rating": 4.8
+  },
+  {
+    "id": 29,
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "price": 699,
+    "stock": 95,
+    "brand": "Boldfit",
+    "rating": 4.4
+  },
+  {
+    "id": 30,
+    "name": "Dumbbell Set",
+    "category": "Fitness",
+    "price": 2999,
+    "stock": 28,
+    "brand": "Kore",
+    "rating": 4.6
+  },
+  {
+    "id": 31,
+    "name": "Protein Shaker",
+    "category": "Fitness",
+    "price": 399,
+    "stock": 140,
+    "brand": "Boldfit",
+    "rating": 4.2
+  },
+  {
+    "id": 32,
+    "name": "Cookware Set",
+    "category": "Kitchen",
+    "price": 3499,
+    "stock": 32,
+    "brand": "Prestige",
+    "rating": 4.5
+  },
+  {
+    "id": 33,
+    "name": "Mixer Grinder",
+    "category": "Kitchen",
+    "price": 2799,
+    "stock": 40,
+    "brand": "Bajaj",
+    "rating": 4.3
+  },
+  {
+    "id": 34,
+    "name": "Electric Kettle",
+    "category": "Kitchen",
+    "price": 999,
+    "stock": 85,
+    "brand": "Philips",
+    "rating": 4.4
+  },
+  {
+    "id": 35,
+    "name": "Air Fryer",
+    "category": "Kitchen",
+    "price": 4999,
+    "stock": 20,
+    "brand": "Philips",
+    "rating": 4.7
+  },
+  {
+    "id": 36,
+    "name": "Notebook Pack",
+    "category": "Stationery",
+    "price": 299,
+    "stock": 250,
+    "brand": "Classmate",
+    "rating": 4.5
+  },
+  {
+    "id": 37,
+    "name": "Ball Pen Set",
+    "category": "Stationery",
+    "price": 149,
+    "stock": 300,
+    "brand": "Reynolds",
+    "rating": 4.1
+  },
+  {
+    "id": 38,
+    "name": "Marker Set",
+    "category": "Stationery",
+    "price": 249,
+    "stock": 180,
+    "brand": "Camlin",
+    "rating": 4.3
+  },
+  {
+    "id": 39,
+    "name": "School Bag",
+    "category": "Stationery",
+    "price": 1199,
+    "stock": 90,
+    "brand": "Skybags",
+    "rating": 4.4
+  },
+  {
+    "id": 40,
+    "name": "Calculator",
+    "category": "Stationery",
+    "price": 499,
+    "stock": 120,
+    "brand": "Casio",
+    "rating": 4.8
+  },
+  {
+    "id": 41,
+    "name": "Novel Collection",
+    "category": "Books",
+    "price": 999,
+    "stock": 45,
+    "brand": "Penguin",
+    "rating": 4.7
+  },
+  {
+    "id": 42,
+    "name": "Programming Book",
+    "category": "Books",
+    "price": 799,
+    "stock": 60,
+    "brand": "O'Reilly",
+    "rating": 4.9
+  },
+  {
+    "id": 43,
+    "name": "Science Encyclopedia",
+    "category": "Books",
+    "price": 1299,
+    "stock": 25,
+    "brand": "DK",
+    "rating": 4.8
+  },
+  {
+    "id": 44,
+    "name": "Mobile Phone",
+    "category": "Electronics",
+    "price": 15999,
+    "stock": 35,
+    "brand": "Samsung",
+    "rating": 4.6
+  },
+  {
+    "id": 45,
+    "name": "Tablet",
+    "category": "Electronics",
+    "price": 18999,
+    "stock": 15,
+    "brand": "Lenovo",
+    "rating": 4.5
+  },
+  {
+    "id": 46,
+    "name": "Smart TV 43 Inch",
+    "category": "Electronics",
+    "price": 27999,
+    "stock": 10,
+    "brand": "Sony",
+    "rating": 4.8
+  },
+  {
+    "id": 47,
+    "name": "Refrigerator",
+    "category": "Home Appliances",
+    "price": 24999,
+    "stock": 8,
+    "brand": "LG",
+    "rating": 4.7
+  },
+  {
+    "id": 48,
+    "name": "Washing Machine",
+    "category": "Home Appliances",
+    "price": 21999,
+    "stock": 12,
+    "brand": "Samsung",
+    "rating": 4.6
+  },
+  {
+    "id": 49,
+    "name": "Vacuum Cleaner",
+    "category": "Home Appliances",
+    "price": 4999,
+    "stock": 25,
+    "brand": "Eureka Forbes",
+    "rating": 4.4
+  },
+  {
+    "id": 50,
+    "name": "Air Conditioner",
+    "category": "Home Appliances",
+    "price": 35999,
+    "stock": 6,
+    "brand": "Daikin",
+    "rating": 4.8
+  }
+]
+

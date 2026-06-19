@@ -1,0 +1,33 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments (Crucial for FastAPI)
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets (Never commit these!)
+.env
+.env.*
+!.env.example
+secrets.toml
+
+# Databases (SQLite logs and local instances)
+*.db
+*.sqlite3
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
