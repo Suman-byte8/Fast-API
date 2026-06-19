@@ -38,5 +38,14 @@ def list_products(
 
     return {"total": len(products), "products": products}
 
+# dynamic routes
+@app.get("/product/{product_id}")
+def get_produdtc_by_id(product_id:int):
+    products = get_all_products()
 
+    for product in products :
+        if product["id"] == product_id:
+            return product
+
+    raise HTTPException(status_code = "404", detail= "Product not found")
 
