@@ -72,3 +72,18 @@ def create_product(product: Product):
     with open("services/products.json", "w") as f:
         json.dump(products, f, indent=4)
     return {"message": "Product created successfully", "product": product.dict()}
+
+# delete route to delete a product by id
+@app.delete("/products/{product_id}")
+def delete_product(product_id: int):
+    products = get_all_products()
+
+    for product in products:
+        if product["id"] == product_id:
+            products.remove(product)
+
+            with open("services/products.json", "w") as f:
+                json.dump(products, f, indent=4)
+            return {"message": "Product deleted successfully"}
+    
+    raise HTTPException(status_code=404, detail="Product not found")
