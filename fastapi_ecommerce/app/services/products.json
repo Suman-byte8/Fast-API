@@ -450,10 +450,10 @@
         "rating": 4.8
     },
     {
-        "id": 0,
-        "name": "string",
-        "category": "string",
-        "price": 0.0,
-        "rating": 0.0
+        "id": 51,
+        "name": "Gym Bag",
+        "category": "Fitness and Gym",
+        "price": 4500.0,
+        "rating": 4.0
     }
 ]

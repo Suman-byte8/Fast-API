@@ -1,5 +1,9 @@
 from fastapi import FastAPI, HTTPException, Query
 from services.products import get_all_products
+from schema.product import Product
+import json
+
+
 app = FastAPI()
 
 # static route
@@ -49,3 +53,22 @@ def get_produdtc_by_id(product_id:int):
 
     raise HTTPException(status_code = "404", detail= "Product not found")
 
+
+
+# post route to create a new product
+@app.post("/products", status_code=201)
+def create_product(product: Product):
+    products = get_all_products()
+
+    # check if product with the same id already exists
+    for existing_product in products:
+        if existing_product["id"]== product.id:
+            raise HTTPException(status_code=400, detail="Product with the same ID already exists")
+    
+    # add the new product to the list
+    products.append(product.dict())
+
+    # save the updated products list to the JSON file
+    with open("services/products.json", "w") as f:
+        json.dump(products, f, indent=4)
+    return {"message": "Product created successfully", "product": product.dict()}
