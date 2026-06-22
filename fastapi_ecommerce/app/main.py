@@ -87,3 +87,18 @@ def delete_product(product_id: int):
             return {"message": "Product deleted successfully"}
     
     raise HTTPException(status_code=404, detail="Product not found")
+
+# put route to update a product by id
+@app.put("/products/{product_id}")
+def update_product(product_id:int, updated_product: Product):
+    products = get_all_products()
+
+    for index, product in enumerate(products):
+        if product["id"] == product_id:
+            products[index] = updated_product.dict()
+
+            with open("services/products.json", "w") as f:
+                json.dump(products, f, indent = 4)
+            return {"message": "Product updated successfully", "product": updated_product.dict()}
+        
+    raise HTTPException(status_code=404, detail="Product not found")

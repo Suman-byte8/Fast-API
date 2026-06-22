@@ -432,12 +432,19 @@
         "rating": 4.6
     },
     {
-        "id": 50,
-        "name": "Air Conditioner",
+        "id": 49,
+        "name": "Vacuum Cleaner",
         "category": "Home Appliances",
-        "price": 35999,
-        "stock": 6,
-        "brand": "Daikin",
-        "rating": 4.8
+        "price": 4999,
+        "stock": 25,
+        "brand": "Eureka Forbes",
+        "rating": 4.4
+    },
+    {
+        "id": 0,
+        "name": "Fridge",
+        "category": "string",
+        "price": 0.0,
+        "rating": 0.0
     }
 ]
