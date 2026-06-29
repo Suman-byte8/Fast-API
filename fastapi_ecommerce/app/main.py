@@ -1,3 +1,5 @@
+from app.services.books import update_book
+from app.services.books import get_book_by_id
 from fastapi import FastAPI, HTTPException, Query, Depends
 from app.services.products import get_all_products
 from app.schema.product import Product
@@ -119,3 +121,20 @@ def read_books(db: Session = Depends(get_db)):
 @app.post("/books/", response_model=Book)
 def create_book_route(book: BookCreate, db: Session = Depends(get_db)):
     return create_book(db, book)
+
+# get book by id
+@app.get("/books/{book_id}", response_model=Book)
+def get_book_by_id_route(book_id: int, db: Session = Depends(get_db)):
+    book_query_set = get_book_by_id(db, book_id)
+    if not book_query_set:
+        raise HTTPException(status_code=404, detail="Book not found")
+    return book_query_set
+
+
+@app.put("/books/{book_id}", response_model=Book)
+def update_book_route(book_id: int, book: BookCreate, db: Session = Depends(get_db),):
+    updated_book = update_book(db, book_id, book)
+    if not updated_book:
+        raise HTTPException(status_code=404, detail="Book not found")
+    return updated_book
+    
