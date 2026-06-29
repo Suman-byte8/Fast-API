@@ -1,6 +1,6 @@
 from fastapi import FastAPI, HTTPException, Query
-from services.products import get_all_products
-from schema.product import Product
+from app.services.products import get_all_products
+from app.schema.product import Product
 import json
 
 

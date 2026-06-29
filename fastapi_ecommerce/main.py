@@ -1,5 +1,9 @@
+from db.db import create_table
+
 def main():
-    print("Hello from fastapi-ecommerce!")
+    print("Creating database tables...")
+    create_table()
+    print("Database tables created successfully!")
 
 
 if __name__ == "__main__":
