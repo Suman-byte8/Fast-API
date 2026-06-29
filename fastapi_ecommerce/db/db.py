@@ -19,7 +19,7 @@ def get_db():
 
 def create_table():
     # Import models here to register them with Base.metadata
-    from models.models import Book
+    from app.models.models import Book
     Base.metadata.create_all(bind=engine)
 
 

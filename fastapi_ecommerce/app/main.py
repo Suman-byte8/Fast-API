@@ -1,7 +1,11 @@
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Depends
 from app.services.products import get_all_products
 from app.schema.product import Product
+from app.services.books import create_book, get_all_books
+from app.schema.books import BookCreate, Book
 import json
+from db.db import get_db
+from sqlalchemy.orm import Session
 
 
 app = FastAPI()
@@ -102,3 +106,16 @@ def update_product(product_id:int, updated_product: Product):
             return {"message": "Product updated successfully", "product": updated_product.dict()}
         
     raise HTTPException(status_code=404, detail="Product not found")
+
+
+# books routes
+
+# get all books
+@app.get("/books/", response_model=list[Book])
+def read_books(db: Session = Depends(get_db)):
+    return get_all_books(db)
+
+# create a new book
+@app.post("/books/", response_model=Book)
+def create_book_route(book: BookCreate, db: Session = Depends(get_db)):
+    return create_book(db, book)
