@@ -1,3 +1,4 @@
+from app.services.books import delete_book
 from app.services.books import update_book
 from app.services.books import get_book_by_id
 from fastapi import FastAPI, HTTPException, Query, Depends
@@ -130,7 +131,7 @@ def get_book_by_id_route(book_id: int, db: Session = Depends(get_db)):
         raise HTTPException(status_code=404, detail="Book not found")
     return book_query_set
 
-
+# update book
 @app.put("/books/{book_id}", response_model=Book)
 def update_book_route(book_id: int, book: BookCreate, db: Session = Depends(get_db),):
     updated_book = update_book(db, book_id, book)
@@ -138,3 +139,10 @@ def update_book_route(book_id: int, book: BookCreate, db: Session = Depends(get_
         raise HTTPException(status_code=404, detail="Book not found")
     return updated_book
     
+# delete book
+@app.delete("/books/{book_id}", status_code=204)
+def delete_book_route(book_id: int, db: Session = Depends(get_db)):
+    deleted_book = delete_book(db, book_id)
+    if not deleted_book:
+        raise HTTPException(status_code=404, detail="Book not found")
+    return {"message": "Book deleted successfully"}

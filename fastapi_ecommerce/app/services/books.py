@@ -34,3 +34,13 @@ def update_book(db: Session, book_id: int, data: BookCreate):
     db.commit()
     db.refresh(book)
     return book
+
+# delete book
+
+def delete_book(db:Session, id:int):
+    book = get_book_by_id(db, id)
+    if not book:
+        return None
+    db.delete(book)
+    db.commit()
+    return book
